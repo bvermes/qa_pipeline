@@ -1,0 +1,7 @@
+.git
+.venv
+.pytest_cache
+__pycache__
+artifacts
+.DS_Store
+Professional assignment - DS MLE.pdf

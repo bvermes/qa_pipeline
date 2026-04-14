@@ -1,0 +1,25 @@
+services:
+  api:
+    build: .
+    command: uvicorn qa_pipeline.api.main:app --host 0.0.0.0 --port 8000
+    environment:
+      TOKENIZERS_PARALLELISM: "false"
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./artifacts:/app/artifacts
+      - ./data:/app/data
+
+  ui:
+    build: .
+    command: streamlit run src/qa_pipeline/demo/app.py --server.address 0.0.0.0 --server.port 8501
+    environment:
+      QA_PIPELINE_API_URL: http://api:8000
+      TOKENIZERS_PARALLELISM: "false"
+    depends_on:
+      - api
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./artifacts:/app/artifacts
+      - ./data:/app/data

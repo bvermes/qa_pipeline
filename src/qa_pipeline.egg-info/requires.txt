@@ -1,0 +1,12 @@
+fastapi
+numpy
+pydantic
+pyyaml
+requests
+sentence-transformers
+streamlit
+transformers
+uvicorn[standard]
+
+[dev]
+pytest

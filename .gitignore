@@ -1,0 +1,13 @@
+.venv/
+.vscode/
+.pytest_cache/
+__pycache__/
+*.pyc
+.DS_Store
+Professional assignment - DS MLE.pdf
+artifacts/
+data/raw/*
+!data/raw/wiki_pages.jsonl
+!data/eval/
+!data/eval/questions.json
+INTERVIEW_PREP.md

@@ -1,0 +1,54 @@
+{
+  "examples": [
+    {
+      "question": "What is retrieval-augmented generation?",
+      "reference_answer": "Retrieval-augmented generation is a technique that augments a language model with retrieved external documents so it can answer using relevant context.",
+      "expected_sources": ["Retrieval-augmented generation", "Large language model"]
+    },
+    {
+      "question": "What is the role of PyTorch in machine learning?",
+      "reference_answer": "PyTorch is an open-source machine learning framework used for deep learning and tensor computation.",
+      "expected_sources": ["PyTorch"]
+    },
+    {
+      "question": "What problem does pandas solve in Python?",
+      "reference_answer": "pandas is a Python library for data manipulation and analysis, especially for labeled and tabular data.",
+      "expected_sources": ["pandas (software)", "Python (programming language)"]
+    },
+    {
+      "question": "What is scikit-learn used for?",
+      "reference_answer": "Scikit-learn is a Python machine learning library that offers tools for tasks such as classification, regression, clustering, and preprocessing.",
+      "expected_sources": ["Scikit-learn", "Python (programming language)"]
+    },
+    {
+      "question": "Who founded Nvidia?",
+      "reference_answer": "Nvidia was founded by Jensen Huang, Chris Malachowsky, and Curtis Priem.",
+      "expected_sources": ["Nvidia"]
+    },
+    {
+      "question": "What kind of organization is OpenAI?",
+      "reference_answer": "OpenAI is an artificial intelligence research organization and company focused on developing and deploying AI systems.",
+      "expected_sources": ["OpenAI"]
+    },
+    {
+      "question": "How are data science and machine learning related?",
+      "reference_answer": "Data science is a broader discipline for extracting insight from data, while machine learning is a subset focused on algorithms that learn from data.",
+      "expected_sources": ["Data science", "Machine learning"]
+    },
+    {
+      "question": "What does TensorFlow provide developers?",
+      "reference_answer": "TensorFlow is an open-source machine learning platform and software library for building and training models, especially neural networks.",
+      "expected_sources": ["TensorFlow"]
+    },
+    {
+      "question": "What is a large language model?",
+      "reference_answer": "A large language model is a neural language model trained on large amounts of text to understand and generate natural language.",
+      "expected_sources": ["Large language model"]
+    },
+    {
+      "question": "What does Amazon do as a company?",
+      "reference_answer": "Amazon is a multinational technology company known for e-commerce, cloud computing, digital streaming, and online advertising.",
+      "expected_sources": ["Amazon (company)"]
+    }
+  ]
+}
